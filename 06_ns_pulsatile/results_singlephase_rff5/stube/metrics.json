@@ -1,0 +1,31 @@
+{
+  "experiment": "10_ns_unsteady_pulsatile",
+  "variant": "single_phase_rff5",
+  "geometry": "stube",
+  "epochs": 60000,
+  "noisy_rmse": 0.10029200464487076,
+  "modes": {
+    "with_data": {
+      "mse": 0.08397487550973892,
+      "rmse": 0.2897841878186919,
+      "relative_l2": 0.7255094647407532,
+      "max_error": 1.1313061714172363,
+      "noisy_rmse": 0.10029200464487076,
+      "improvement_factor": 0.3460920535375106,
+      "noise_reduction_pct": -188.94046823054742,
+      "rmse_u": 0.37431302666664124,
+      "rel_l2_u": 0.669303297996521,
+      "rmse_v": 0.33438628911972046,
+      "rel_l2_v": 0.821105420589447,
+      "rmse_w": 0.0004601669206749648,
+      "residual_Ru_l2": 52.87282180786133,
+      "residual_Ru_max": 1024.197021484375,
+      "residual_Rv_l2": 45.054420471191406,
+      "residual_Rv_max": 1431.504638671875,
+      "residual_Rw_l2": 0.07627641409635544,
+      "residual_Rw_max": 1.8223299980163574,
+      "residual_Rc_l2": 4.345438480377197,
+      "residual_Rc_max": 134.4078826904297
+    }
+  }
+}

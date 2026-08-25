@@ -1,0 +1,20 @@
+{
+  "experiment": "05_heat_denoising_2d",
+  "title": "2D heat denoising",
+  "noise_level": 0.1,
+  "epochs": 5000,
+  "noisy_rmse": 0.0216213371604681,
+  "modes": {
+    "with_data": {
+      "mse": 2.7226573365624063e-05,
+      "rmse": 0.005217908907371234,
+      "relative_l2": 0.016211653128266335,
+      "max_error": 0.020563645288348198,
+      "noisy_rmse": 0.0216213371604681,
+      "improvement_factor": 4.143678539486206,
+      "noise_reduction_pct": 75.8668537998125,
+      "residual_heat_l2": 0.01612916588783264,
+      "residual_heat_max": 0.2937062084674835
+    }
+  }
+}

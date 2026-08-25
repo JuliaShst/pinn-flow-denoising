@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-07-26T17:49:36",
+  "python": "3.13.5",
+  "platform": "Linux-7.0.4+deb13-amd64-x86_64-with-glibc2.41",
+  "problem": {
+    "geometry": "stube",
+    "variant": "single-phase RFF sigmas=(5.0,)",
+    "U0": 1.0,
+    "A": 0.3,
+    "f": 2.0,
+    "T_total": 1.0,
+    "nu": 0.01,
+    "noise_sigma": 0.1,
+    "n_data": 48800
+  },
+  "pinn_config": {
+    "model": {
+      "hidden_layers": [
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "activation": "tanh",
+      "kernel_initializer": "glorot_uniform",
+      "output_activation": "linear",
+      "fourier_feature_sigmas": [
+        5.0
+      ],
+      "fourier_feature_dim": 64,
+      "fourier_feature_seed": 42
+    },
+    "training": {
+      "adam_epochs": 60000,
+      "adam_lr": 0.001,
+      "adam_beta1": 0.9,
+      "adam_beta2": 0.999,
+      "adam_epsilon": 1e-07,
+      "adam_clipnorm": 1.0,
+      "use_lbfgs": true,
+      "lbfgs_maxiter": 500,
+      "lbfgs_maxcor": 50,
+      "lbfgs_ftol": 1e-12,
+      "lbfgs_gtol": 1e-08,
+      "log_every": 3000,
+      "seed": 1234
+    },
+    "sampling": {
+      "n_interior": 6000,
+      "n_boundary": 200,
+      "n_initial": 500,
+      "n_test": 500
+    },
+    "loss": {
+      "w_pde": 0.05,
+      "pde_weights": {
+        "Rc": 1.0
+      },
+      "w_bc": 5.0,
+      "w_ic": 2.0,
+      "w_data": 5.0,
+      "bc_weights": {}
+    },
+    "physics": {},
+    "name": "pinn_experiment",
+    "description": "",
+    "tags": []
+  },
+  "elapsed_sec": 733.8,
+  "tensorflow": "2.21.0"
+}

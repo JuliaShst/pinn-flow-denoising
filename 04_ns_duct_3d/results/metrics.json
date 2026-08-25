@@ -1,0 +1,30 @@
+{
+  "experiment": "08_ns_denoising_3d",
+  "title": "3D NS denoising (duct)",
+  "noise_level": 0.1,
+  "epochs": 10000,
+  "noisy_rmse": 0.09976360946893692,
+  "modes": {
+    "with_data": {
+      "mse": 0.00018066154734697193,
+      "rmse": 0.013441039667636278,
+      "relative_l2": 0.04762258753180504,
+      "max_error": 0.10159504413604736,
+      "noisy_rmse": 0.09976360946893692,
+      "improvement_factor": 7.422313447162172,
+      "noise_reduction_pct": 86.5271117001622,
+      "rmse_u": 0.022981856018304825,
+      "rel_l2_u": 0.04701155051589012,
+      "rmse_v": 0.00277872197329998,
+      "rmse_w": 0.0024693419691175222,
+      "residual_Ru_l2": 0.11278470605611801,
+      "residual_Ru_max": 0.2897944152355194,
+      "residual_Rv_l2": 0.018100406974554062,
+      "residual_Rv_max": 0.09678091108798981,
+      "residual_Rw_l2": 0.021355079486966133,
+      "residual_Rw_max": 0.12221375852823257,
+      "residual_Rc_l2": 0.012107579968869686,
+      "residual_Rc_max": 0.047543056309223175
+    }
+  }
+}

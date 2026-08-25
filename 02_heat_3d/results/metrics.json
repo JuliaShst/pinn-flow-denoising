@@ -1,0 +1,20 @@
+{
+  "experiment": "06_heat_denoising_3d",
+  "title": "3D heat denoising",
+  "noise_level": 0.1,
+  "epochs": 5000,
+  "noisy_rmse": 0.015465931966900826,
+  "modes": {
+    "with_data": {
+      "mse": 2.448146369715687e-05,
+      "rmse": 0.004947874664657227,
+      "relative_l2": 0.02649267204105854,
+      "max_error": 0.02694353461265564,
+      "noisy_rmse": 0.015465931966900826,
+      "improvement_factor": 3.125772784297529,
+      "noise_reduction_pct": 68.00791135480006,
+      "residual_heat_l2": 0.03563308343291283,
+      "residual_heat_max": 0.3500210642814636
+    }
+  }
+}

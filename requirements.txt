@@ -1,0 +1,11 @@
+pinn-pde-solver @ git+https://github.com/JuliaShst/pinn-pde-solver.git@main
+
+numpy>=1.26
+scipy>=1.11
+tensorflow>=2.16
+matplotlib>=3.8
+pyyaml>=6.0
+
+# optional, uncomment to log runs to Weights & Biases
+# the experiments run without it, WANDB_MODE=disabled also turns it off
+# wandb

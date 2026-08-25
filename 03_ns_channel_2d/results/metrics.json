@@ -1,0 +1,27 @@
+{
+  "experiment": "07_ns_denoising_2d",
+  "title": "2D NS denoising (Poiseuille)",
+  "noise_level": 0.1,
+  "epochs": 10000,
+  "noisy_rmse": 0.09887287765741348,
+  "modes": {
+    "with_data": {
+      "mse": 2.062141356873326e-05,
+      "rmse": 0.004541080660892653,
+      "relative_l2": 0.009022247046232224,
+      "max_error": 0.016445636749267578,
+      "noisy_rmse": 0.09887287765741348,
+      "improvement_factor": 21.77298423894936,
+      "noise_reduction_pct": 95.407152326822,
+      "rmse_u": 0.006094607058912516,
+      "rel_l2_u": 0.00856221653521061,
+      "rmse_v": 0.002024496905505657,
+      "residual_Ru_l2": 0.0244962926954031,
+      "residual_Ru_max": 0.08585186302661896,
+      "residual_Rv_l2": 0.007463064976036549,
+      "residual_Rv_max": 0.03469507768750191,
+      "residual_Rc_l2": 0.003291875356808305,
+      "residual_Rc_max": 0.014142278581857681
+    }
+  }
+}

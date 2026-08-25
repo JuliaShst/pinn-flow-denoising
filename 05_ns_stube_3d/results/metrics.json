@@ -1,0 +1,31 @@
+{
+  "experiment": "09_ns_denoising_3d_stube",
+  "title": "3D NS denoising (S-tube)",
+  "noise_level": 0.1,
+  "epochs": 10000,
+  "noisy_rmse": 0.10077989101409912,
+  "modes": {
+    "with_data": {
+      "mse": 0.0032522492110729218,
+      "rmse": 0.057028494729152036,
+      "relative_l2": 0.14312684535980225,
+      "max_error": 0.24114298820495605,
+      "noisy_rmse": 0.10077989101409912,
+      "improvement_factor": 1.7671848344014258,
+      "noise_reduction_pct": 43.41282357491958,
+      "rmse_u": 0.06714824587106705,
+      "rel_l2_u": 0.1206299290060997,
+      "rmse_v": 0.07130180299282074,
+      "rel_l2_v": 0.1747797280550003,
+      "rmse_w": 0.012802871875464916,
+      "residual_Ru_l2": 0.46237611770629883,
+      "residual_Ru_max": 3.000472068786621,
+      "residual_Rv_l2": 0.4325728416442871,
+      "residual_Rv_max": 3.2950687408447266,
+      "residual_Rw_l2": 0.1322391927242279,
+      "residual_Rw_max": 0.8169383406639099,
+      "residual_Rc_l2": 0.0876753181219101,
+      "residual_Rc_max": 0.6266921758651733
+    }
+  }
+}
